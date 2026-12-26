@@ -1,0 +1,6 @@
+{
+  "name": "史脉沙盘 · 1914–2026 全球历史地缘3D沙盘",
+  "description": "以全球3D地形沙盘全景呈现从第一次世界大战至2026年圣诞节的重大战役、领土变迁、地缘格局演变及中国与世界历史的深度联动。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
